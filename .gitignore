@@ -12,3 +12,5 @@ tools/diagrams/node_modules/
 
 # Local editorial notes
 docs/
+
+.local/

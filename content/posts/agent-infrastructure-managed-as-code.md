@@ -1,6 +1,6 @@
 ---
 title: 'Agent Infrastructure Should Be Managed as Code'
-date: 2027-01-26
+date: 2027-02-02
 draft: false
 description: "Tools, policies, prompts, and workflows shape what an agent does. Version them, review them, promote them through environments, and keep a way back."
 tags: ['agents', 'infrastructure-as-code', 'platform', 'reliability', 'delivery']

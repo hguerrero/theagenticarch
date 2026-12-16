@@ -1,6 +1,6 @@
 ---
 title: 'You Can’t Build Reliable Agents Without Testing Their Tools'
-date: 2027-02-02
+date: 2027-02-09
 draft: false
 description: "Agent testing starts with dependable tool contracts and realistic failure behavior. Authorization paths and full task outcomes come after that."
 tags: ['agents', 'testing', 'apis', 'events', 'reliability']

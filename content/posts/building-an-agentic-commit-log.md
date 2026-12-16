@@ -1,6 +1,6 @@
 ---
 title: 'Building an Agentic Commit Log'
-date: 2027-02-09
+date: 2027-02-16
 draft: false
 description: "A practical design for the log behind an agent's history: what counts as an event, how to identify and order it, how to keep schemas honest, and how every memory view gets rebuilt from it."
 tags: ['agents', 'events', 'kafka', 'observability', 'architecture', 'memory']
